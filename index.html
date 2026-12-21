@@ -1,4 +1,13 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Johnson's Studio</title>
+
+<style>
 /* GLOBAL */
 * {
     margin: 0;
@@ -71,8 +80,14 @@ main {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* HOME */
@@ -181,3 +196,174 @@ footer {
         font-size: 40px;
     }
 }
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">Johnson's Studio</div>
+
+    <nav>
+        <button class="active" onclick="showTab('home', this)">Home</button>
+        <button onclick="showTab('leaders', this)">Leaders</button>
+        <button onclick="showTab('bots', this)">Discord Bots</button>
+        <button onclick="showTab('roblox', this)">Roblox Games</button>
+        <button onclick="showTab('about', this)">About Us</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="tab active">
+        <div class="hero">
+            <h1>Welcome to <span>Johnson's Studio</span></h1>
+            <p>Creating amazing experiences, Discord bots, and Roblox games.</p>
+
+            <button onclick="showTab('about', document.querySelectorAll('nav button')[4])">
+                Discover More
+            </button>
+        </div>
+    </section>
+
+    <!-- LEADERS -->
+    <section id="leaders" class="tab">
+        <h2>Our Leaders</h2>
+        <p class="description">
+            Meet the people behind Johnson's Studio.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Studio Owner</h3>
+                <p>Johnson</p>
+            </div>
+
+            <div class="card">
+                <h3>Co-Owner</h3>
+                <p>Coming Soon</p>
+            </div>
+
+            <div class="card">
+                <h3>Management</h3>
+                <p>Coming Soon</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCORD BOTS -->
+    <section id="bots" class="tab">
+        <h2>Discord Bots</h2>
+        <p class="description">
+            Discover our Discord bot projects and services.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Moderation Bot</h3>
+                <p>Keep your Discord server safe and organized.</p>
+            </div>
+
+            <div class="card">
+                <h3>Utility Bot</h3>
+                <p>Useful tools to improve your Discord community.</p>
+            </div>
+
+            <div class="card">
+                <h3>Custom Bots</h3>
+                <p>Custom Discord bot solutions for your server.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROBLOX GAMES -->
+    <section id="roblox" class="tab">
+        <h2>Roblox Games</h2>
+        <p class="description">
+            Explore games created and developed by our studio.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Game Project 1</h3>
+                <p>Our upcoming Roblox game project.</p>
+            </div>
+
+            <div class="card">
+                <h3>Game Project 2</h3>
+                <p>More exciting adventures are coming soon.</p>
+            </div>
+
+            <div class="card">
+                <h3>Coming Soon</h3>
+                <p>Stay tuned for future releases!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="tab">
+        <h2>About Johnson's Studio</h2>
+
+        <p class="description">
+            Johnson's Studio is a creative studio focused on making
+            amazing digital experiences. We work on Discord bots,
+            Roblox games, and exciting new projects.
+
+            <br><br>
+
+            Our mission is to create, innovate, and bring ideas to life.
+            We believe in creativity, teamwork, and quality.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>Build creative and enjoyable projects.</p>
+            </div>
+
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>Grow into an amazing development studio.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Johnson's Studio. All rights reserved.
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function showTab(tabId, button) {
+
+    // Hide all tabs
+    document.querySelectorAll('.tab').forEach(tab => {
+        tab.classList.remove('active');
+    });
+
+    // Remove active navigation style
+    document.querySelectorAll('nav button').forEach(btn => {
+        btn.classList.remove('active');
+    });
+
+    // Show selected tab
+    document.getElementById(tabId).classList.add('active');
+
+    // Highlight selected button
+    button.classList.add('active');
+
+    // Scroll to top
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+</script>
+
+</body>
+</html>
