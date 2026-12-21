@@ -1,0 +1,97 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found | Johnson's Studio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #111;
+      color: white;
+      font-family: "TH Sarabun PSK", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .error-container {
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 120px;
+      color: #ff8000;
+      line-height: 1;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 23px;
+      color: #bbb;
+      margin-bottom: 30px;
+    }
+
+    a {
+      display: inline-block;
+      background: #ff8000;
+      color: #111;
+      padding: 12px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 22px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    a:hover {
+      background: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <script>
+    const validPages = [
+      "home",
+      "leaders",
+      "discord-bots",
+      "roblox-games",
+      "about-us"
+    ];
+
+    const basePath = "/Johnsons-Studio/";
+    const path = window.location.pathname.replace(/\/+$/, "");
+    const slug = path.split("/").pop();
+
+    if (validPages.includes(slug)) {
+      window.location.replace(
+        basePath + "?tab=" + encodeURIComponent(slug)
+      );
+    }
+  </script>
+
+  <div class="error-container">
+    <h1>404</h1>
+    <h2>Page Not Found</h2>
+    <p>Oops! The page you're looking for doesn't exist or may have been moved.</p>
+    <a href="/Johnsons-Studio/">Back to Home</a>
+  </div>
+</body>
+</html>
+```
