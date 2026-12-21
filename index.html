@@ -1,0 +1,183 @@
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "TH Sarabun PSK", sans-serif;
+}
+
+body {
+    background: #121212;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #1c1c1c;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #ff8800;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff8800;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav button:hover,
+nav button.active {
+    background: #ff8800;
+    color: #111;
+}
+
+/* MAIN */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+.tab {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.tab.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* HOME */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #242424, #4a2600);
+    border: 1px solid #ff8800;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #ff9900;
+}
+
+.hero p {
+    color: #dddddd;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    padding: 13px 25px;
+    background: #ff8800;
+    color: #111;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* CARDS */
+h2 {
+    color: #ff9900;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #cccccc;
+    font-size: 24px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    border: 1px solid #663800;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #ff8800;
+    box-shadow: 0 5px 20px #ff880033;
+}
+
+.card h3 {
+    color: #ff9900;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cccccc;
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #999999;
+    border-top: 1px solid #663800;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
