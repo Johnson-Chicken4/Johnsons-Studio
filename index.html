@@ -9,6 +9,79 @@
 
 <style>
 /* GLOBAL */
+    
+/* DISCORD BOT CARDS */
+
+.bot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.bot-card {
+    background: #1c1c1c;
+    border: 1px solid #663800;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.bot-card:hover {
+    transform: translateY(-6px);
+    border-color: #ff8800;
+    box-shadow: 0 8px 25px #ff880033;
+}
+
+.bot-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.bot-pfp {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff8800;
+    background: #333;
+}
+
+.bot-name {
+    color: #ff9900;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.bot-type {
+    display: inline-block;
+    background: #663800;
+    color: #ffbb66;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.bot-info {
+    border-top: 1px solid #663800;
+    padding-top: 15px;
+    margin-top: 12px;
+}
+
+.bot-info h4 {
+    color: #ff9900;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.bot-info p {
+    color: #cccccc;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -254,29 +327,100 @@ footer {
     </section>
 
     <!-- DISCORD BOTS -->
-    <section id="bots" class="tab">
-        <h2>Discord Bots</h2>
-        <p class="description">
-            Discover our Discord bot projects and services.
-        </p>
 
-        <div class="cards">
-            <div class="card">
-                <h3>Moderation Bot</h3>
-                <p>Keep your Discord server safe and organized.</p>
+<!-- DISCORD BOTS -->
+<section id="bots" class="tab">
+
+    <h2>Our Discord Bots</h2>
+
+    <p class="description">
+        Meet the Discord bots developed by Johnson's Studio.
+    </p>
+
+    <div class="bot-grid">
+
+        <!-- BOT 1 -->
+        <div class="bot-card">
+
+            <div class="bot-header">
+                <img src="images/moderation.png"
+                     alt="Moderation Bot"
+                     class="bot-pfp">
+
+                <div>
+                    <div class="bot-name">Moderation Bot</div>
+                    <span class="bot-type">Moderation</span>
+                </div>
             </div>
 
-            <div class="card">
-                <h3>Utility Bot</h3>
-                <p>Useful tools to improve your Discord community.</p>
+            <div class="bot-info">
+                <h4>Description</h4>
+                <p>A powerful Discord moderation bot for managing communities.</p>
             </div>
 
-            <div class="card">
-                <h3>Custom Bots</h3>
-                <p>Custom Discord bot solutions for your server.</p>
+            <div class="bot-info">
+                <h4>Purpose</h4>
+                <p>Helps server staff manage members, maintain order, and keep communities safe.</p>
             </div>
+
         </div>
-    </section>
+
+        <!-- BOT 2 -->
+        <div class="bot-card">
+
+            <div class="bot-header">
+                <img src="images/utility.png"
+                     alt="Utility Bot"
+                     class="bot-pfp">
+
+                <div>
+                    <div class="bot-name">Utility Bot</div>
+                    <span class="bot-type">Utility</span>
+                </div>
+            </div>
+
+            <div class="bot-info">
+                <h4>Description</h4>
+                <p>A useful Discord bot packed with helpful server tools.</p>
+            </div>
+
+            <div class="bot-info">
+                <h4>Purpose</h4>
+                <p>Makes everyday server management easier and more convenient.</p>
+            </div>
+
+        </div>
+
+        <!-- BOT 3 -->
+        <div class="bot-card">
+
+            <div class="bot-header">
+                <img src="images/custom.png"
+                     alt="Custom Bot"
+                     class="bot-pfp">
+
+                <div>
+                    <div class="bot-name">Custom Bot</div>
+                    <span class="bot-type">Custom</span>
+                </div>
+            </div>
+
+            <div class="bot-info">
+                <h4>Description</h4>
+                <p>A customizable Discord bot designed for different communities.</p>
+            </div>
+
+            <div class="bot-info">
+                <h4>Purpose</h4>
+                <p>Provides custom features and automation based on server requirements.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 
     <!-- ROBLOX GAMES -->
     <section id="roblox" class="tab">
